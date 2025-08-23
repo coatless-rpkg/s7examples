@@ -1,0 +1,10 @@
+^README\.Rmd$
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.github$
+^\.devcontainer$
+^[.]?air[.]toml$
+^\.vscode$
+^vignettes/\.quarto$
+^vignettes/*_files$
+^LICENSE\.md$
