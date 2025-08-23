@@ -10,7 +10,7 @@ Authors@R: c(
     )
 Description: Examples of common object-oriented programming classes in R's S7,
     including bank accounts, .., and .. .
-URL: https://github.com/coatless-rpkg/s7examples
+URL: https://github.com/coatless-rpkg/s7examples, https://r-pkg.thecoatlessprofessor.com/s7examples/
 BugReports: https://github.com/coatless-rpkg/s7examples/issues
 License: AGPL (>= 3) 
 Encoding: UTF-8
