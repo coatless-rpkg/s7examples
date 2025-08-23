@@ -12,6 +12,7 @@ Examples of common object-oriented programming classes in R's S7, including bank
 Useful links:
 \itemize{
   \item \url{https://github.com/coatless-rpkg/s7examples}
+  \item \url{https://r-pkg.thecoatlessprofessor.com/s7examples/}
   \item Report bugs at \url{https://github.com/coatless-rpkg/s7examples/issues}
 }
 
